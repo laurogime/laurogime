@@ -1,0 +1,2 @@
+Python, PostgreSQL, SQL Server, pytest, Git, VS Code: https://github.com/devicons/devicon (MIT, https://github.com/devicons/devicon/blob/master/LICENSE)
+Power BI, GitHub: https://github.com/simple-icons/simple-icons (CC0), brand marks belong to their respective owners.
